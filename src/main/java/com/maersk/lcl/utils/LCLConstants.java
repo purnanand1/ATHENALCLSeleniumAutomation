@@ -14,7 +14,8 @@ public class LCLConstants {
     public static final String GENERATED_DEST_SHEET   = "Destination_Combined";
 
     // Reference
-    public static final String REFERENCE_FILE        = "C:\\Users\\PTH174\\Downloads\\STAFSJO VALVES AB 2026 H1 SRT.xlsx";
+    public static final String REFERENCE_FILE        =  "C:\\Users\\PTH174\\Downloads\\LCL Contract SRT 3.0_LCLUATMany - T1.xlsx";
+   // public static final String REFERENCE_FILE        = "C:\\Users\\PTH174\\Downloads\\STAFSJO VALVES AB 2026 H1 SRT.xlsx";
     public static final String REF_SHEET_OCEAN       = "Freight";
     public static final String REF_SHEET_ORIGIN      = "Origin";
     public static final String REF_SHEET_DESTINATION = "Destination"; // if your sheet is 'destination' (lowercase), change here

@@ -242,6 +242,35 @@ public class ContractRateComparator {
 
         ALIASES.put("validity end date",
                 Arrays.asList("Validity End Date"));
+
+        // Transport / Service Provider
+        ALIASES.put("transport provider",
+                Arrays.asList("Transport Provider", "Service Provider"));
+
+// Planned Load
+        ALIASES.put("planned load",
+                Arrays.asList("Planned Load"));
+
+// Via
+        ALIASES.put("via",
+                Arrays.asList("Via"));
+
+// Planned Discharge
+        ALIASES.put("planned discharge",
+                Arrays.asList("Planned Discharge"));
+
+// Included Charges - Freight
+        ALIASES.put("included charges - freight",
+                Arrays.asList("Included Charges - Freight", "Freight Included Charges"));
+
+// Included Charges - Origin
+        ALIASES.put("included charges - origin",
+                Arrays.asList("Included Charges - Origin", "Origin Included Charges"));
+
+// Included Charges - Destination
+        ALIASES.put("included charges - destination",
+                Arrays.asList("Included Charges - Destination", "Destination Included Charges"));
+
         // Generated-only
         ALIASES.put("source", Arrays.asList("Source","Rate Source"));
     }
@@ -359,6 +388,17 @@ public class ContractRateComparator {
 
                 Aliases.normalizeDateInPlace(row, "validity start date");
                 Aliases.normalizeDateInPlace(row, "validity end date");
+
+               // New hederas added
+
+                normalizeKeyValueInPlace(row, "transport provider");
+                normalizeKeyValueInPlace(row, "planned load");
+                normalizeKeyValueInPlace(row, "via");
+                normalizeKeyValueInPlace(row, "planned discharge");
+                normalizeKeyValueInPlace(row, "included charges - freight");
+                normalizeKeyValueInPlace(row, "included charges - origin");
+                normalizeKeyValueInPlace(row, "included charges - destination");
+
 
 
 

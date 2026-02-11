@@ -89,6 +89,36 @@ public class Aliases {
         ALIASES.put("expressions",
                 Arrays.asList("Expressions", "Expression"));
 
+
+        // Transport / Service Provider
+        ALIASES.put("transport provider",
+                Arrays.asList("Transport Provider", "Service Provider"));
+
+// Planned Load
+        ALIASES.put("planned load",
+                Arrays.asList("Planned Load"));
+
+// Via
+        ALIASES.put("via",
+                Arrays.asList("Via"));
+
+// Planned Discharge
+        ALIASES.put("planned discharge",
+                Arrays.asList("Planned Discharge"));
+
+// Included Charges - Freight
+        ALIASES.put("included charges - freight",
+                Arrays.asList("Included Charges - Freight", "Freight Included Charges"));
+
+// Included Charges - Origin
+        ALIASES.put("included charges - origin",
+                Arrays.asList("Included Charges - Origin", "Origin Included Charges"));
+
+// Included Charges - Destination
+        ALIASES.put("included charges - destination",
+                Arrays.asList("Included Charges - Destination", "Destination Included Charges"));
+
+
         // ===== SOURCE (only in generated) =====
 
 

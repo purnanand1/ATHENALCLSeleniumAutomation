@@ -5,6 +5,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.time.Month;
 import java.util.List;
 
 public class ContractRatesPage {
@@ -43,7 +44,9 @@ public class ContractRatesPage {
         WebElement dropdownMenu = driver.findElement(By.id("react-select-6-listbox"));
         List<WebElement> optionslist = dropdownMenu.findElements(By.className("MultiSelect__option"));
         for (WebElement option : optionslist) {
-            if (option.getText().trim().equals(valueToSelect)) {
+            if (option.getText().trim().equalsIgnoreCase(valueToSelect)) {
+
+
                 option.click();
                 break;
             }
@@ -86,6 +89,9 @@ public class ContractRatesPage {
         String monthName = monthNames[Integer.parseInt(month) - 1];
 
         WebElement monthElement = driver.findElement(By.xpath("//div[@aria-label='Choose " + monthName + " " + year + "']"));
+       String Month = monthElement.getText();
+
+       System.out.println(Month);
         monthElement.click();
 
         driver.findElement(By.xpath("//div[contains(@aria-label, '" + date + "') and contains(@class, 'react-datepicker__day')]")).click();

@@ -29,10 +29,10 @@ public class LCLFullScrapeTest {
     @Parameters({"customerCode", "date", "month", "year"})
     @BeforeClass
     public void setUp(
-            @Optional("LCL-TEST1") String customerCode,
-            @Optional("11") String date,
-            @Optional("06") String month,
-            @Optional("2028") String year
+            @Optional("IN02350825T1") String customerCode,
+            @Optional("23") String date,
+            @Optional("01") String month,
+            @Optional("2026") String year
     ) {
 
         new File(LCLConstants.OUTPUT_DIR).mkdirs();

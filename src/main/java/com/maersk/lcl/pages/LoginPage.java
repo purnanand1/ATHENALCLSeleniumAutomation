@@ -18,7 +18,7 @@ public class LoginPage {
         Thread.sleep(2000);
         driver.findElement(By.id("idSIButton9")).click();
         Thread.sleep(2000);
-        driver.findElement(By.id("i0118")).sendKeys("3rgL0ibA(brUd7=v"); // consider vault/secret mgmt in future
+        driver.findElement(By.id("i0118")).sendKeys("+Zt78!pcglMd0pTk"); // consider vault/secret mgmt in future
         Thread.sleep(2000);
         driver.findElement(By.id("idSIButton9")).click();
         Thread.sleep(2000);

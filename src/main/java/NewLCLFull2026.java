@@ -22,7 +22,7 @@
         // -----------------------------
         // Paths for output & reference (EDIT these to your local paths)
         // -----------------------------
-        private static final String OUTPUT_DIR = "C:\\Users\\PTH174\\Downloads\\LCL_Out\\";
+    private static final String OUTPUT_DIR = "C:\\Users\\PTH174\\Downloads\\LCL_Out\\";
         private static final String GENERATED_OCEAN_FILE = OUTPUT_DIR + "combined_ocean.xlsx";
         private static final String GENERATED_ORIGIN_FILE = OUTPUT_DIR + "combined_origin.xlsx";
         private static final String GENERATED_DEST_FILE   = OUTPUT_DIR + "combined_destination.xlsx";
@@ -32,7 +32,7 @@
         private static final String GENERATED_DEST_SHEET   = "Destination_Combined";
 
         // Reference for comparison (EDIT file path if needed)
-        private static final String REFERENCE_FILE        = "C:\\Users\\PTH174\\Downloads\\STAFSJO VALVES AB 2026 H1 SRT.xlsx";
+        private static final String REFERENCE_FILE        =  "C:\\Users\\PTH174\\Downloads\\LCL Contract SRT 3.0_LCLUATT3.xlsx";
         private static final String REF_SHEET_OCEAN       = "Freight";
         private static final String REF_SHEET_ORIGIN      = "Origin";
         private static final String REF_SHEET_DESTINATION = "Destination";
@@ -85,7 +85,7 @@
             Thread.sleep(2000);
             driver.findElement(By.id("idSIButton9")).click();
             Thread.sleep(2000);
-            driver.findElement(By.id("i0118")).sendKeys("%W2&mofmOm1i0bgW"); // consider storing secrets securely
+            driver.findElement(By.id("i0118")).sendKeys("+Zt78!pcglMd0pTk"); // consider storing secrets securely
             Thread.sleep(2000);
             driver.findElement(By.id("idSIButton9")).click();
             Thread.sleep(2000);

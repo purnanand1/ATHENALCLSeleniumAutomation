@@ -84,14 +84,19 @@ public class ContractRatesPage {
 
         Thread.sleep(2000);
 
-        String[] monthNames = {"January","February","March","April","May","June",
-                "July","August","September","October","November","December"};
+        String[] monthNames = {
+                "January", "February", "March", "April", "May", "June",
+                "July", "August", "September", "October", "November", "December"
+        };
+
         String monthName = monthNames[Integer.parseInt(month) - 1];
 
-        WebElement monthElement = driver.findElement(By.xpath("//div[@aria-label='Choose " + monthName + " " + year + "']"));
-       String Month = monthElement.getText();
+        // Example: monthName = "March"
 
-       System.out.println(Month);
+        WebElement monthElement = driver.findElement(By.xpath("//div[@aria-label='Choose " + monthName + " " + year + "']"));
+       String Month1 = monthElement.getText();
+
+       System.out.println(Month1);
         monthElement.click();
 
         driver.findElement(By.xpath("//div[contains(@aria-label, '" + date + "') and contains(@class, 'react-datepicker__day')]")).click();

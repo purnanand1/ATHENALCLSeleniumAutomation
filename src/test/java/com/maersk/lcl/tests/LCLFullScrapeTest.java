@@ -29,9 +29,9 @@ public class LCLFullScrapeTest {
     @Parameters({"customerCode", "date", "month", "year"})
     @BeforeClass
     public void setUp(
-            @Optional("IN02350825T1") String customerCode,
-            @Optional("23") String date,
-            @Optional("01") String month,
+            @Optional("IN02350825T4") String customerCode,
+            @Optional("15") String date,
+            @Optional("02") String month,
             @Optional("2026") String year
     ) {
 
